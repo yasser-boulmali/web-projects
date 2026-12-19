@@ -1,0 +1,72 @@
+body{
+  display:flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.calc-container{
+  background-color:#242424;
+  border:none;
+  border-radius:40px;
+  padding-top:25px;
+  padding-bottom: 25px;
+  display:grid;
+  grid-template-rows: 1fr 2fr;
+}
+.result-container{
+  color:white;
+  font-size: 29px;
+  margin:0;
+  border:none;
+  width:100%;
+  padding-left:10px;
+  padding-top:55px;
+}
+.buttons-container{
+  display:grid;
+  row-gap:10px;
+  column-gap: 10px;
+}
+.first-line, .second-line, .third-line, .fourth-line{
+  display:grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  column-gap:5px;
+  margin-right:10px;
+  margin-left:10px;
+}
+.fifth-line{
+  display:grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  column-gap:5px;
+  margin-right:10px;
+  margin-left:10px;
+}
+.zero-button{
+  grid-column:span 2;
+}
+button{
+  padding:10px 10px;
+  border:none;
+  border-radius:10px;
+  text-align: center;
+  cursor:pointer;
+}
+.delete-icon{
+  width:24px;
+  height:24px;
+  object-fit:contain;
+}
+.special-button{
+  background-color:rgb(177, 176, 176);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.operation-button, .equal-button{
+  background-color: rgb(223, 173, 7);
+}
+.number-button, .zero-button{
+  background-color: white;
+}
